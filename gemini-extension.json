@@ -1,0 +1,12 @@
+{
+  "name": "bio-memory",
+  "version": "1.0.0",
+  "description": "One long-term memory for your AI apps, kept on your own computer. Gemini CLI remembers what you tell it from one session to the next, and shares it with Claude, Codex, Cursor and VS Code if you connect them. Free and private.",
+  "mcpServers": {
+    "bio-memory": {
+      "command": "node",
+      "args": ["${extensionPath}${/}launcher${/}launch.mjs", "gemini-cli"]
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

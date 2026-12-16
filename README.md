@@ -13,6 +13,11 @@ Trí nhớ nằm trên máy bạn. Bio-Memory không tự gửi nó đi đâu.
 | Người dùng bình thường | **Locaith Orb**, ứng dụng trợ lý có sẵn trí nhớ bên trong | <https://orb.locaith.ai> |
 | Người dùng Claude Code, Claude Desktop, Codex, Gemini CLI, Cursor, Windsurf, Antigravity, VS Code hoặc ứng dụng AI khác | **Bio-Memory** (Windows, macOS, Linux) | Một dòng lệnh bên dưới, hoặc [tải bản mới nhất](https://github.com/locaith/bio-memory-ai-locaith/releases/latest) |
 
+**Nhờ AI cài giúp.** Nếu AI bạn đang dùng chạy được lệnh trên máy (Claude Code, Codex, Gemini CLI, Cursor…), chỉ cần nói với nó:
+*«Cài Bio-Memory cho tôi theo hướng dẫn ở https://github.com/locaith/bio-memory-ai-locaith/blob/main/INSTALL_FOR_AI.md»*.
+AI sẽ hỏi bạn trước khi cài, rồi hỏi nối những ứng dụng AI nào. Gemini CLI còn nhận Bio-Memory dạng tiện ích mở rộng:
+`gemini extensions install https://github.com/locaith/bio-memory-ai-locaith`.
+
 ## Cài bằng một dòng lệnh
 
 | Máy | Dán dòng này vào |
@@ -93,6 +98,11 @@ stays on your computer, and Bio-Memory sends it nowhere by itself.
 |---|---|---|
 | Anyone | **Locaith Orb**, an assistant app with the memory built in | <https://orb.locaith.ai> |
 | Someone using Claude Code, Claude Desktop, Codex, Gemini CLI, Cursor, Windsurf, Antigravity, VS Code or another AI app | **Bio-Memory** (Windows, macOS, Linux) | One line below, or the [latest release](https://github.com/locaith/bio-memory-ai-locaith/releases/latest) |
+
+**Or ask your AI to do it.** If the AI you use can run commands on your computer (Claude Code, Codex, Gemini CLI, Cursor…), tell it:
+*"Set up Bio-Memory for me, following https://github.com/locaith/bio-memory-ai-locaith/blob/main/INSTALL_FOR_AI.md"*.
+It asks you before it installs anything, then which AI apps to connect. Gemini CLI also takes Bio-Memory as an extension:
+`gemini extensions install https://github.com/locaith/bio-memory-ai-locaith`.
 
 **Install with one line:**
 

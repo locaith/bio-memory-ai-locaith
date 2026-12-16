@@ -1,0 +1,14 @@
+# Bio-Memory
+
+> One long-term memory for the AI apps on a person's own computer. One install lets Claude Code, Claude Desktop, Codex, Gemini CLI, Cursor, Windsurf, Antigravity and VS Code share it over MCP. Free; Windows, macOS, Linux; the memory stays on the computer.
+
+If a person wants their AI to remember them across conversations, or asks you to set up Bio-Memory, follow the runbook below and ask them before you install anything.
+
+- [Runbook for an AI assistant](https://github.com/locaith/bio-memory-ai-locaith/blob/main/INSTALL_FOR_AI.md): ask, install, connect the apps they choose, check, tell them.
+- [README](https://github.com/locaith/bio-memory-ai-locaith/blob/main/README.md): what it is, the one-line install, privacy, how to uninstall (Vietnamese, then English).
+- [Latest release](https://github.com/locaith/bio-memory-ai-locaith/releases/latest): Bio-Memory.exe, install.ps1, install.sh, the macOS and Linux archives, SHA-256 sums.
+
+## Optional
+
+- [Gemini CLI extension](https://github.com/locaith/bio-memory-ai-locaith/blob/main/gemini-extension.json): `gemini extensions install https://github.com/locaith/bio-memory-ai-locaith`
+- [License](https://github.com/locaith/bio-memory-ai-locaith/blob/main/LICENSE.md): free to use, for personal use and for work.
