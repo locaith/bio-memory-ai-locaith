@@ -17,6 +17,7 @@ Trí nhớ nằm trên máy bạn. Bio-Memory không tự gửi nó đi đâu.
 *«Cài Bio-Memory cho tôi theo hướng dẫn ở https://github.com/locaith/bio-memory-ai-locaith/blob/main/INSTALL_FOR_AI.md»*.
 AI sẽ hỏi bạn trước khi cài, rồi hỏi nối những ứng dụng AI nào. Gemini CLI còn nhận Bio-Memory dạng tiện ích mở rộng:
 `gemini extensions install https://github.com/locaith/bio-memory-ai-locaith --ref main`.
+Claude Desktop nhận Bio-Memory dạng tiện ích: tải [bio-memory.mcpb](https://github.com/locaith/bio-memory-ai-locaith/releases/download/mcpb-v1.0.0/bio-memory.mcpb) rồi bấm đúp vào tệp (hoặc kéo nó vào Claude Desktop › Settings › Extensions); máy chưa có Bio-Memory thì Claude chỉ bạn cách cài.
 
 ## Cài bằng một dòng lệnh
 
@@ -103,6 +104,7 @@ stays on your computer, and Bio-Memory sends it nowhere by itself.
 *"Set up Bio-Memory for me, following https://github.com/locaith/bio-memory-ai-locaith/blob/main/INSTALL_FOR_AI.md"*.
 It asks you before it installs anything, then which AI apps to connect. Gemini CLI also takes Bio-Memory as an extension:
 `gemini extensions install https://github.com/locaith/bio-memory-ai-locaith --ref main`.
+Claude Desktop takes it as an extension: download [bio-memory.mcpb](https://github.com/locaith/bio-memory-ai-locaith/releases/download/mcpb-v1.0.0/bio-memory.mcpb) and double-click it (or drag it into Claude Desktop › Settings › Extensions); if Bio-Memory is not on the computer yet, Claude tells you how to install it.
 
 **Install with one line:**
 

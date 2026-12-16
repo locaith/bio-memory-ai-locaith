@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.locaith/bio-memory",
+  "title": "Bio-Memory",
+  "description": "One long-term memory for all your AI apps, kept on your own computer: private, local and free.",
+  "version": "1.0.0",
+  "websiteUrl": "https://github.com/locaith/bio-memory-ai-locaith",
+  "repository": {
+    "url": "https://github.com/locaith/bio-memory-ai-locaith",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/locaith/bio-memory-ai-locaith/main/mcpb/icon.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/locaith/bio-memory-ai-locaith/releases/download/mcpb-v1.0.0/bio-memory.mcpb",
+      "version": "1.0.0",
+      "fileSha256": "106180639e5ef860688682264cb801beb39422881b1171640c3fbe7f07f708f6",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

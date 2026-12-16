@@ -1,0 +1,47 @@
+{
+  "manifest_version": "0.3",
+  "name": "bio-memory",
+  "display_name": "Bio-Memory",
+  "version": "1.0.0",
+  "description": "One long-term memory for your AI apps, kept on your own computer. Claude remembers what you tell it from one chat to the next, and shares it with Claude Code, Codex, Gemini CLI, Cursor and VS Code if you connect them.",
+  "long_description": "Bio-Memory is a long-term memory that lives on your computer, in one file of your own. Tell Claude something once (your name, your projects, how you like the work done) and it can find it again in any later chat, and so can every other AI app you connect to the same memory.\n\nThis extension is small: it finds the Bio-Memory program on your computer and lets Claude Desktop use it. If the program is not installed yet, Claude sees a single tool, set_up_bio_memory, that tells you the one line to install it (free). The extension itself installs nothing and changes nothing.\n\nWhat stays private: the memory is kept on your computer. Nothing is sent anywhere by Bio-Memory; what Claude reads from it goes to Claude like anything else you write in the chat.\n\nInstall the program: https://github.com/locaith/bio-memory-ai-locaith#readme",
+  "author": {
+    "name": "Locaith Solution Tech",
+    "url": "https://github.com/locaith"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/locaith/bio-memory-ai-locaith"
+  },
+  "homepage": "https://github.com/locaith/bio-memory-ai-locaith",
+  "documentation": "https://github.com/locaith/bio-memory-ai-locaith#readme",
+  "support": "https://github.com/locaith/bio-memory-ai-locaith/issues",
+  "icon": "icon.png",
+  "server": {
+    "type": "node",
+    "entry_point": "launcher/launch.mjs",
+    "mcp_config": {
+      "command": "node",
+      "args": ["${__dirname}/launcher/launch.mjs", "claude-desktop"]
+    }
+  },
+  "tools": [
+    {"name": "remember", "description": "Store one fact for the long term."},
+    {"name": "recall", "description": "Look up the long-term memory by keywords or by what a question means."},
+    {"name": "history", "description": "The life of one memory: still valid, superseded, corrected or forgotten."},
+    {"name": "correct", "description": "Mark a memory as wrong from the start and name the correct one."},
+    {"name": "supersede", "description": "A fact stopped being true and a new one replaces it (a new address, a new price)."},
+    {"name": "forget", "description": "Forget a memory, only when you clearly ask."},
+    {"name": "explain", "description": "Where a memory came from and how far to trust it."},
+    {"name": "stats", "description": "How much the memory holds and how much space it takes."},
+    {"name": "list", "description": "List everything that is remembered, newest first."}
+  ],
+  "keywords": ["memory", "long-term memory", "local", "privacy", "personal knowledge", "mcp"],
+  "license": "Bio-Memory License 1.0",
+  "compatibility": {
+    "platforms": ["win32", "darwin", "linux"],
+    "runtimes": {
+      "node": ">=18.0.0"
+    }
+  }
+}
