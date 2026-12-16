@@ -10,5 +10,5 @@ If a person wants their AI to remember them across conversations, or asks you to
 
 ## Optional
 
-- [Gemini CLI extension](https://github.com/locaith/bio-memory-ai-locaith/blob/main/gemini-extension.json): `gemini extensions install https://github.com/locaith/bio-memory-ai-locaith`
+- [Gemini CLI extension](https://github.com/locaith/bio-memory-ai-locaith/blob/main/gemini-extension.json): `gemini extensions install https://github.com/locaith/bio-memory-ai-locaith --ref main`
 - [License](https://github.com/locaith/bio-memory-ai-locaith/blob/main/LICENSE.md): free to use, for personal use and for work.

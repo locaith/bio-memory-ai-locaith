@@ -59,7 +59,7 @@ The person then quits that app completely and opens it again. For Claude Code, B
 project: the notes Claude Code already keeps are copied in first, then Claude Code's own memory is switched off, so that a
 session has one memory.
 
-Gemini CLI can also get it as an extension: `gemini extensions install https://github.com/locaith/bio-memory-ai-locaith`.
+Gemini CLI can also get it as an extension: `gemini extensions install https://github.com/locaith/bio-memory-ai-locaith --ref main`.
 
 ## 3. Check
 
